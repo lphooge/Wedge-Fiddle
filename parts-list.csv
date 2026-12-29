@@ -1,0 +1,30 @@
+Part,Quantity,Unit,Unit price (EUR),Total (EUR),Data status,Specification,Group,"Notes, source"
+"Edge-glued spruce board, 18 mm",1,pc,13.25,13.25,complete,"Exclusivholz (brand), 800 × 400 × 18 mm",Wood,"Example: Bauhaus (German DIY store) item 25865336. Enough for all 6 wooden parts (800 × 200 mm would do on paper), see sheet ""Cut list"""
+"Violin fingerboard 4/4, ebony",1,pc,9.95,9.95,complete,"Dilwe, 260 mm long",Violin parts,Replacement ebony fingerboard. Amazon.de: “Ebenholz Holz Violine Griffbrett Ersatzteil (4/4)”
+"Violin nut, ebony",2,pc,7.11,14.22,estimated,"GEWA or similar, approx. 24 mm wide",Violin parts,"Amazon.de: “Gewa Sattel Ebenholz Violine Oben”. Probably 2 were used: 1 as the nut, 1 for the ebony strip and the string retainers. With careful cutting, 1 may be enough"
+Violin bridge 4/4 without piezo (set of 5),1,set,11.3,11.3,complete,Foot width on the original approx. 41.5 mm,Violin parts,"Maple bridges, pack of 5. Amazon.de: “Ahorn Violin Brücke 4/4 Größe”. 1 needed, cut to height. The piezo comes with the preamp set"
+Violin string set 4/4,1,set,7.99,7.99,complete,"generic, G-D-A-E, all with ball end",Violin parts,"Steel-core strings with ball end. Amazon.de: “Geigensaiten 4 Stück 1/2 1/4 1/8 – Violinsaiten mit Stahlkern als Violinensaiten-Ersatz, Kugelende”. The ball ends are essential. Better strings give a better sound."
+Ebony strip for the string rest,1,pc,0,0,complete,"approx. 60 × 8 × 4 mm, top sanded round",Violin parts,"Cut from the 2nd nut, so no price of its own. Width and thickness measured on the original"
+"String retainers on the headstock, ebony",2,pc,0,0,estimated,1 small block per 2 strings,Violin parts,"Cut from the 2nd nut, so no price of its own. Quantity taken from a photo"
+Piezo preamp set CV-210E,1,set,20,20,complete,"Alnicov, with battery box, piezo and output jack",Electronics,"Set with jack, battery box and piezo, labelled “CV-210E”. Amazon.de: “Alnicov Electric Violin Pickup Piezo Vorverstärker Zubehör mit Active Tone System”"
+"Guitar output jack (6.3 mm / 1/4"")",0,pc,,,open,9 mm hole,Electronics,Not needed if you buy the CV-210E set (jack included). Otherwise set the quantity to 1
+Toggle switch on/off (set of 4),1,set,4.99,4.99,estimated,"Powice or similar, 2-pin, 6 mm mounting hole; 6.5 mm hole in the model",Electronics,Amazon.de: “Kippschalter 12V 6mm”. 1 needed. Size not confirmed
+9 V battery,1,pc,2.5,2.5,open,6LR61,Electronics,"Amazon, DIY store, supermarket"
+Guitar tuners (set of 6),1,set,17.9,17.9,estimated,"Harley Benton Parts, 3 left + 3 right, chrome; 8.8 mm hole, 6.5 mm post",Hardware,Thomann R3/L3 Large Knob. 2 left + 2 right needed. Screws and bushings included. Model not confirmed
+String ferrules (set of 6),1,set,5.99,5.99,estimated,Alnicov or similar; hole approx. 6 × 10 mm (estimated),Hardware,Amazon.de: “Alnicov 6 Stück Saitenhalterungen für Gitarren-Teile”. 4 needed. Measure the outer diameter before drilling
+"Wood screws, neck to body",4,pc,0.04,7,estimated,"approx. 4 × 30 mm, countersunk",Hardware,"Quantity taken from a photo. Size is a suggestion for 2 × 18 mm of wood. Total = price of one pack, hardly available individually"
+"Wood screws, electronics box to body",4,pc,0.04,7,estimated,"approx. 3 × 30 mm, countersunk",Hardware,"Quantity and size are a suggestion, not visible in the photos. Adapt the length to the position. Total = price of one pack, hardly available individually"
+Dowels or pins for the wings,4,pc,0.03,6,estimated,Suggestion: wooden dowels 6 × 30 mm,Hardware,"2 per wing, quantity taken from a photo. The holes in the photo look smaller than 6 mm. Total = price of one pack, hardly available individually"
+Screws for preamp and battery box,8,pc,0,0,complete,"small Phillips screws, 4 per faceplate",Hardware,Included in the CV-210E set (12 pcs)
+Screws for the string retainers,2,pc,,,estimated,"approx. 3 × 16 mm, Phillips",Hardware,Quantity taken from a photo. Size is a suggestion
+Guitar strap buttons (set),1,set,4.59,4.59,complete,"generic, with screws, 1 per wing",Support and strap,Amazon.de: “2 Pack Gitarrengurt Fixateur Metall Gitarrengurt Endknopf”. 2 needed. Check the quantity per set before buying
+Ukulele strap,1,pc,11.9,11.9,complete,"Nylon strap, adjustable 76 to 139 cm, black",Support and strap,Amazon.de: “CASCHA Ukulele-Gurt verstellbar I Länge 76 cm bis 139 cm individuell einstellbar”
+Tripod ball head,1,pc,15,15,complete,Tripod thread,Support and strap,"All-metal mini ball head. Amazon.de: “Mini-Kugelkopf, ARTCISE Ganzmetall-Mini-Stativ-Kugelkopf”"
+Threaded inserts for wood (set of 25),1,set,6.59,6.59,estimated,"Standard tripod thread, usually 1/4 inch",Support and strap,"Amazon.de: “QUARKZMAN 25 Stück Gewindeeinsätze Für Holz 1/4""”. 2 needed: 1 in the short wing, 1 in the round rod of the support. Before buying, check that the thread fits the ball head"
+"Thread adapter, ball head to round rod (set of 2)",1,set,3.99,3.99,complete,"Male thread on both sides, matching ball head and threaded insert",Support and strap,"Amazon.de: “Kamera Gewindeadapter, 1/4 Zoll Auf 1/4 Zoll Männlich Adapter Schraube”. 1 needed. Alternative without an adapter: grind the end off the hot-shoe mount that comes with the ball head and glue its threaded rod into the round rod. The threaded insert is then not needed there either"
+Wooden plate for the support,1,pc,,,estimated,"approx. 5 mm thick, round, approx. 70 mm diameter",Support and strap,Diameter estimated from a photo
+"Round rod, 20 mm",1,pc,,,estimated,"20 mm diameter, approx. 140 mm long",Support and strap,"Length read from a photo with a folding rule, please check"
+Cord from the support to the strap button,1,pc,,,open,braided cord,Support and strap,"Required, the ball head does not carry the weight on its own. Length and thickness missing"
+Wood glue,1,bottle,,,open,,Glue and finish,Type and price missing
+"Wood stain, mahogany/red",1,pack,,,open,,Glue and finish,Brand and price missing
+"Boat varnish, 1-component",1,can,,,open,,Glue and finish,"Brand, price and number of coats missing"
