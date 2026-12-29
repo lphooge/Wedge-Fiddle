@@ -6,6 +6,12 @@ Bauplan für eine selbst gebaute elektrische Geige in Keilform aus Fichte-Leimho
 
 <img src="bilder/photos/10-fertig.jpg" alt="Fertige Wedge Fiddle vor einem Verstärker" width="420">
 
+## Alle Teile im Überblick
+
+[![Alle modellierten Teile auseinandergezogen](bilder/render/explosion.jpg)](bilder/render/explosion.jpg)
+
+Dieselbe Ansicht mit Teilenamen steht auf Blatt 1 der [Zeichnungen](Zuschnitte.pdf). Elektronik, Tuner, Saiten und Schrauben sind nicht modelliert, sie stehen in der Stückliste.
+
 ## Motivation
 
 - Nie mit dem Kinnhalten von Geigen warm geworden.
@@ -45,7 +51,7 @@ Bonus, sicher hilfreich, hatte ich beim Bau NICHT, geht ohne:
 | Datei | Inhalt |
 |---|---|
 | `wedge-fiddle.sc` | Parametrisches Modell für SolidCraft, mit den Zeichnungen |
-| `Zuschnitte.pdf` | 8 Zeichnungsblätter (A3) |
+| `Zuschnitte.pdf` | 9 Zeichnungsblätter (A3), Blatt 1 zeigt alle Teile mit Namen |
 | `Stueckliste.csv` / `.xlsx` | Teile, Preise und Bemerkungen, die `.xlsx` auch mit Zuschnittliste |
 | `export/e-geige-gesaegt.step` | Teile, wie sie von der Säge kommen |
 | `export/e-geige-geschnitzt.step` | Fertige Form nach dem Schnitzen und Schleifen |
@@ -56,8 +62,8 @@ Bonus, sicher hilfreich, hatte ich beim Bau NICHT, geht ohne:
 
 Das Modell enthält zwei Varianten, die sich in SolidCraft umschalten lassen:
 
-- **Säge:** gerade Kanten, Grundlage für die Zuschnitte (Blatt 1 bis 4)
-- **Geschnitzt:** runder Hals, facettierter Kopf, gerundete Korpusnase, bündig geschliffene Flügel (Blatt 8)
+- **Säge:** gerade Kanten, Grundlage für die Zuschnitte (Blatt 2 bis 5)
+- **Geschnitzt:** runder Hals, facettierter Kopf, gerundete Korpusnase, bündig geschliffene Flügel (Blatt 9)
 
 | Säge | Geschnitzt |
 |---|---|

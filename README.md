@@ -6,6 +6,12 @@ Plans for a self-built, wedge-shaped electric violin made of edge-glued spruce: 
 
 <img src="bilder/photos/10-fertig.jpg" alt="Finished Wedge Fiddle in front of an amplifier" width="420">
 
+## All parts at a glance
+
+[![Exploded view of all modeled parts](bilder/render/explosion.jpg)](bilder/render/explosion.jpg)
+
+Sheet 1 of the [drawings](cutting-drawings.pdf) shows the same view with part names. Electronics, tuners, strings and screws are not modeled, they are in the parts list.
+
 ## Motivation
 
 - I never got comfortable holding a violin with my chin.
@@ -46,7 +52,7 @@ Bonus: certainly helpful, but I did NOT have these when building it, and it work
 | File | Contents |
 |---|---|
 | `wedge-fiddle.sc` | Parametric model for SolidCraft, including the drawings (names and notes in German) |
-| `cutting-drawings.pdf` | 8 drawing sheets (A3) |
+| `cutting-drawings.pdf` | 9 drawing sheets (A3), sheet 1 shows all parts with their names |
 | `parts-list.csv` / `.xlsx` | Parts, prices and notes; the `.xlsx` also contains the cut list |
 | `export/e-geige-gesaegt.step` | Parts as they come off the saw |
 | `export/e-geige-geschnitzt.step` | Finished shape after carving and sanding |
@@ -72,8 +78,8 @@ The part names in the 3D files are German. Here is what they mean:
 
 The model contains two variants that you can switch between in SolidCraft:
 
-- **Säge (sawn):** straight edges, the basis for the cutting drawings (sheets 1 to 4)
-- **Geschnitzt (carved):** round neck, faceted headstock, rounded nose of the body, wings sanded flush (sheet 8)
+- **Säge (sawn):** straight edges, the basis for the cutting drawings (sheets 2 to 5)
+- **Geschnitzt (carved):** round neck, faceted headstock, rounded nose of the body, wings sanded flush (sheet 9)
 
 | Sawn | Carved |
 |---|---|
